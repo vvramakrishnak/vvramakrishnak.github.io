@@ -1,0 +1,82 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Venkat Kambhampati</title>
+<meta name="claude:search" content="A one-page portfolio for a senior data engineer. It has selected work, a pipeline sketch, work history, skills, education and contact details, in a clean minimal style.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600&display=swap">
+<style>
+/* Layout: single column, left labels beside content, one pipeline strip as the signature */
+:root{--bg:#f8fafb;--panel:#fff;--fg:#15222b;--muted:#566873;--line:#dce4e8;--accent:#0b6e79;
+--head:"Space Grotesk",system-ui,sans-serif;--body:Inter,system-ui,sans-serif}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0f161a;--panel:#151f25;--fg:#e6eef1;--muted:#9bafb9;--line:#27363e;--accent:#5cc4ce;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0f161a;--panel:#151f25;--fg:#e6eef1;--muted:#9bafb9;--line:#27363e;--accent:#5cc4ce;color-scheme:dark}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.65 var(--body)}
+.wrap{max-width:56rem;margin:auto;padding-left:max(20px,env(safe-area-inset-left,0px));padding-right:max(20px,env(safe-area-inset-right,0px))}
+h1,h2,h3{font-family:var(--head);line-height:1.2;margin:0;text-wrap:balance}
+p,ul,ol,dl,dd{margin:0;padding:0} ul,ol{list-style:none}
+a{color:var(--accent);text-underline-offset:3px} a:focus-visible,button:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+nav{display:flex;flex-wrap:wrap;gap:8px 24px;justify-content:space-between;padding-block:20px;border-bottom:1px solid var(--line);font-size:14px}
+nav b{font-family:var(--head)} nav div{display:flex;gap:20px} nav a{color:var(--muted);text-decoration:none} nav a:hover{color:var(--accent)}
+header{padding-block:72px 56px}
+h1{font-size:clamp(2.1rem,6vw,3.5rem);letter-spacing:-.02em;max-width:18ch}
+.role{color:var(--accent);font-weight:600;margin-bottom:12px}
+.lead{color:var(--muted);max-width:60ch;margin-top:20px;font-size:1.1rem}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.btn{font:500 15px var(--body);padding:10px 18px;border-radius:6px;border:1px solid var(--line);background:var(--panel);color:var(--fg);text-decoration:none;cursor:pointer}
+.btn.main{background:var(--accent);border-color:var(--accent);color:var(--bg)}
+.flow{margin-top:56px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding-block:24px}
+.flow ol{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+.flow li{position:relative} .flow li+li::before{content:"→";position:absolute;left:-28px;top:0;color:var(--accent)}
+.flow strong{display:block;font:600 1.5rem var(--head);font-variant-numeric:tabular-nums}
+.flow span,.flow figcaption{color:var(--muted);font-size:14px} figure{margin-inline:0;margin-bottom:0} .flow figcaption{margin-top:16px}
+section{padding-block:48px;scroll-margin-top:16px}
+h2{font-size:1.6rem;margin-bottom:24px}
+.project,.history li{display:grid;grid-template-columns:11rem minmax(0,1fr);gap:8px 32px;padding-block:24px;border-top:1px solid var(--line)}
+.org,.when{color:var(--muted);font-size:14px;font-variant-numeric:tabular-nums}
+h3{font-size:1.15rem;margin-bottom:6px} h3 span{color:var(--muted);font-weight:500}
+.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px} .tags li{font-size:13px;color:var(--accent);border:1px solid var(--line);border-radius:4px;padding:1px 8px;background:var(--panel)}
+dl{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px 40px} dt{font-weight:600} dd{color:var(--muted)}
+footer{border-top:1px solid var(--line);padding-block:48px 64px}
+footer p{color:var(--muted);margin-bottom:8px;overflow-wrap:anywhere}
+@media (max-width:640px){header{padding-block:48px 32px}.flow ol,dl,.project,.history li{grid-template-columns:minmax(0,1fr)}.flow ol{gap:16px}.flow li+li::before{display:none}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<nav><b>Venkat Vijay Kambhampati</b><div><a href="#work">Work</a><a href="#experience">Experience</a><a href="#skills">Skills</a><a href="#contact">Contact</a></div></nav>
+<header>
+<p class="role">Senior Data Engineer · Charlotte, North Carolina</p>
+<h1>I build data platforms that hold up in production.</h1>
+<p class="lead">8+ years developing and modernizing enterprise data systems on GCP, BigQuery, Spark and OpenShift, with a focus on reliability, governance and AI-assisted engineering.</p>
+<div class="actions"><a class="btn main" href="#work">See my work</a><a class="btn" href="https://linkedin.com/in/venkatvijayk/" target="_blank" rel="noopener">LinkedIn</a></div>
+<figure class="flow"><ol>
+<li><strong>45M+</strong><span>daily events from DB2, mainframe, Kafka and external feeds</span></li>
+<li><strong>200+</strong><span>tables, loaded in batch, micro-batch and event-driven modes</span></li>
+<li><strong>BigQuery</strong><span>governed with Airflow, CI/CD and PII controls</span></li></ol>
+<figcaption>Ingestion platforms I contributed to at American Express.</figcaption></figure>
+</header>
+<main>
+<section id="work"><h2>Selected work</h2><article class="project"><p class="org">Wells Fargo</p><div><h3>AI agent for diagnosing pipeline failures</h3><p>Built an agent that reads logs from OpenShift workloads, diagnoses job and pod failures, and recommends remediation steps.</p><ul class="tags"><li>LLMs</li><li>OpenShift</li><li>Log analysis</li></ul></div></article><article class="project"><p class="org">Wells Fargo</p><div><h3>Legacy ETL modernization</h3><p>Used LLMs to convert legacy Ab Initio graphs into YAML configurations, and partnered with legacy and modernization teams on migration planning.</p><ul class="tags"><li>Ab Initio</li><li>YAML</li><li>LLMs</li></ul></div></article><article class="project"><p class="org">American Express</p><div><h3>High-volume ingestion on GCP</h3><p>Contributed to platforms processing 45M+ daily events across 200+ tables. Replay and backfill strategies removed recurring data gaps and improved SLA adherence by about 30%.</p><ul class="tags"><li>BigQuery</li><li>Kafka</li><li>Airflow</li></ul></div></article><article class="project"><p class="org">Univision</p><div><h3>Reporting moved from Excel to Looker</h3><p>Led the migration of complex Excel reporting, cutting report generation time by 40% and improving data accuracy by 25%.</p><ul class="tags"><li>Looker</li><li>dbt</li><li>SQL</li></ul></div></article></section>
+<section id="experience"><h2>Experience</h2><ol class="history"><li><p class="when">Feb 2025 – now</p><div><h3>Senior Data Engineer <span>· Wells Fargo</span></h3><p>Technical owner for a Spark Connect ETL application. Built Apache Iceberg maintenance libraries adopted across the team, and FastAPI services secured through PingFederate and Apigee.</p></div></li><li><p class="when">Jun 2024 – Jan 2025</p><div><h3>Senior Data Engineer <span>· American Express</span></h3><p>Global Loyalty and Benefits. Processed millions of card transactions, improved ETL efficiency by up to 40%, and roughly doubled anomaly-detection coverage in BigQuery.</p></div></li><li><p class="when">Aug 2022 – May 2024</p><div><h3>Senior Data Engineer <span>· Univision</span></h3><p>API ingestion, dbt models, advertising revenue dashboards, and Airflow failure alerts that improved ticket resolution time by 40%.</p></div></li><li><p class="when">Nov 2021 – Aug 2022</p><div><h3>Senior Data Warehouse Engineer <span>· Bed Bath &amp; Beyond</span></h3><p>Migrated Netezza and Teradata analytics workloads to GCP with Airflow and Spark.</p></div></li><li><p class="when">Jun 2021 – Nov 2021</p><div><h3>Big Data Engineer <span>· Charles Schwab</span></h3><p>Moved on-premises Hadoop to BigQuery with automated row-count, checksum and schema reconciliation.</p></div></li><li><p class="when">Mar 2018 – Jul 2019</p><div><h3>Data Engineer <span>· Analytics Quotient</span></h3><p>Python data processing, AWS database support and Power BI reporting.</p></div></li><li><p class="when">May 2017 – Mar 2018</p><div><h3>Data Engineer <span>· Camelot Integrated Solutions</span></h3><p>Data-quality rules and Python checks that cut manual effort by 52%.</p></div></li></ol></section>
+<section id="skills"><h2>Skills</h2><dl><div><dt>Data engineering</dt><dd>Python, SQL, PySpark, Spark, dbt, ETL/ELT, incremental loads, data quality</dd></div><div><dt>Cloud and warehouses</dt><dd>GCP (BigQuery, Dataproc, Pub/Sub, Dataflow, Cloud Storage, Cloud Functions), AWS, Azure, Snowflake</dd></div><div><dt>Streaming and orchestration</dt><dd>Apache Airflow, Kafka, Pub/Sub, Kinesis</dd></div><div><dt>Platform</dt><dd>OpenShift, Kubernetes, Docker, Terraform, Apache Iceberg, Hadoop, Hive, Databricks</dd></div><div><dt>APIs and governance</dt><dd>FastAPI, REST, PingFederate, Apigee, PII governance, encryption</dd></div><div><dt>Delivery and observability</dt><dd>GitHub Actions, Jenkins, Azure DevOps, logging, health probes, alerting</dd></div><div><dt>AI-assisted engineering</dt><dd>LLMs, Claude, GitHub Copilot, Devin, agentic log analysis</dd></div><div><dt>Reporting</dt><dd>Looker, Power BI, Tableau</dd></div></dl></section>
+<section id="education"><h2>Education and certifications</h2><dl>
+<div><dt>M.S., Business Analytics and Information Systems</dt><dd>University of South Florida, 2019–2021</dd></div>
+<div><dt>B.Tech., Aerospace Engineering</dt><dd>Amrita University, 2013–2017</dd></div>
+<div><dt>Google Cloud Certified Data Engineer</dt><dd>Certification</dd></div>
+<div><dt>SnowPro Core</dt><dd>Snowflake certification</dd></div></dl></section>
+</main>
+<footer id="contact"><h2>Get in touch</h2><p>Email me about data engineering roles.</p><p><a href="mailto:vvrkrishna.k@gmail.com">vvrkrishna.k@gmail.com</a></p>
+<div class="actions"><button class="btn" id="copy">Copy email</button></div></footer>
+</div>
+<script>
+document.getElementById("copy").onclick=function(){var b=this;function f(){b.textContent="Select the address above to copy"}
+try{navigator.clipboard.writeText("vvrkrishna.k@gmail.com").then(function(){b.textContent="Copied"},f)}catch(e){f()}};
+</script>
+</body>
+</html>
